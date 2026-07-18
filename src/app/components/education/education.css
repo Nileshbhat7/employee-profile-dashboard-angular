@@ -1,0 +1,68 @@
+.card{
+    min-height:240px;
+}
+
+h4{
+    font-size:22px;
+    font-weight:600;
+}
+
+.btn{
+    width:34px;
+    height:34px;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:1px solid #e5e5e5;
+}
+
+.timeline{
+    position:relative;
+    margin-left:18px;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:3px;
+    top:0;
+    bottom:0;
+    width:2px;
+    background:#ddd;
+}
+
+.timeline-item{
+    position:relative;
+    display:flex;
+    margin-bottom:22px;
+}
+
+.dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#cfcfcf;
+    margin-left:-18px;
+    margin-right:18px;
+    margin-top:8px;
+    z-index:2;
+}
+
+.content h6{
+    font-weight:500;
+    margin-bottom:4px;
+}
+
+.content p{
+    margin-bottom:2px;
+    color:#777;
+}
+
+.content small{
+    color:#999;
+}
+
+.card-body{
+    padding:30px;
+}

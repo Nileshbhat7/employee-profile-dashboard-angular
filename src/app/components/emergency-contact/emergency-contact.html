@@ -1,0 +1,38 @@
+<div class="card shadow-sm border-0 rounded-4 h-100">
+
+    <div class="card-body">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="mb-0">Emergency Contact</h4>
+
+        <button class="btn btn-light rounded-circle btn-sm">
+            <i class="bi bi-pencil"></i>
+        </button>
+    </div>
+
+    <ng-container *ngFor="let contact of employee.emergencyContacts; let last = last">
+
+        <h5 class="fw-semibold mb-4">{{ contact.title }}</h5>
+
+        <div class="row mb-3">
+            <div class="col-6 title">Name</div>
+            <div class="col-6 value">{{ contact.name }}</div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-6 title">Relationship</div>
+            <div class="col-6 value">{{ contact.relationship }}</div>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-6 title">Phone</div>
+            <div class="col-6 value">{{ contact.phone }}</div>
+        </div>
+
+        <hr *ngIf="!last">
+
+    </ng-container>
+
+</div>
+
+</div>

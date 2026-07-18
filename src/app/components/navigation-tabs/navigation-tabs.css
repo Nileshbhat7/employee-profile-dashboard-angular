@@ -1,0 +1,27 @@
+.nav-tabs{
+    border-bottom:none;
+}
+
+.nav-link{
+    border:none !important;
+    color:#6c757d;
+    font-size:15px;
+    font-weight:500;
+    padding:18px 18px;
+}
+
+.nav-link.active{
+    /* color:#ff7a00 !important; */
+    /* border-bottom:3px solid #ff7a00 !important; */
+    background:white;
+     color:#ff8c00!important;
+    border-bottom:3px solid #ff8c00!important;
+}
+
+.card{
+    overflow:hidden;
+}
+
+.card-body{
+    padding:30px;
+}

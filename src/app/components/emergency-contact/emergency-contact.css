@@ -1,0 +1,35 @@
+.card{
+    min-height:390px;
+}
+
+h4{
+    font-size:26px;
+    font-weight:600;
+}
+
+.title{
+    font-weight:500;
+    color:#444;
+}
+
+.value{
+    color:#8b8b8b;
+}
+
+.btn{
+    width:34px;
+    height:34px;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border:1px solid #e5e5e5;
+}
+
+hr{
+    margin:25px 0;
+}
+
+.card-body{
+    padding:30px;
+}

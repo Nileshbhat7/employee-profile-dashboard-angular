@@ -1,0 +1,37 @@
+.card{
+    background:white;
+}
+
+img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+}
+
+h3{
+    font-weight:700;
+}
+
+table td:last-child{
+    color:#666;
+    font-weight:400;
+}
+
+.left-section{
+    border-right:2px dashed #d9d9d9;
+    gap:24px;
+}
+.send-message{
+    text-decoration:none;
+    color:#222;
+    font-weight:500;
+}
+
+.card-body{
+    padding:30px;
+}
+
+.label{
+    font-weight:500;
+    color:#444;
+}

@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f6fa;
+}
+
+.card{
+    border-radius:16px !important;
+}
+
+.table>:not(caption)>*>*{
+    border-bottom-color:#eee;
+}
+
+.card{
+    box-shadow:0 2px 8px rgba(0,0,0,.06)!important;
+}
+
+.card{
+    border-radius:18px!important;
+}
+
+body{
+    background:#f7f8fa;
+}
+
+body{
+    background:#f3f4f6;
+    font-family:'Poppins',sans-serif;
+}
+
+.card{
+    border:none !important;
+    border-radius:16px !important;
+    box-shadow:0 2px 8px rgba(0,0,0,.06) !important;
+}

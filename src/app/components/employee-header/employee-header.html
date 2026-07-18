@@ -1,0 +1,64 @@
+<div class="card shadow-sm border-0 rounded-4 p-4">
+  <div class="row align-items-center">
+    <!-- Left -------------------------->
+    <div class="col-lg-6 d-flex left-section">
+      <img
+        src="/images/profile.jpeg"
+        class="rounded-circle"
+        width="120"
+        height="120"
+        alt="Profile"
+      />
+
+      <div>
+        <h3 class="mb-1">{{ employee.name }}</h3>
+
+        <h5 class="text-secondary">{{ employee.team }}</h5>
+
+        <p class="mb-1">{{ employee.designation }}</p>
+
+        <p class="mb-1">Employee ID : {{ employee.employeeId }}</p>
+
+        <p class="mb-4">Date of Join : {{ employee.dateOfJoin }}</p>
+
+        <a href="#" class="send-message"> Send Message </a>
+      </div>
+    </div>
+
+    <!-------------------Right -->
+
+    <div class="col-lg-6">
+      <table class="table table-borderless mb-0">
+        <tr>
+          <td class="label">Phone</td>
+          <td>{{ employee.contact.phone }}</td>
+        </tr>
+
+        <tr>
+          <td class="label">Email</td>
+          <td>{{ employee.contact.email }}</td>
+        </tr>
+
+        <tr>
+          <td class="label">Birthday</td>
+          <td>{{ employee.contact.birthday }}</td>
+        </tr>
+
+        <tr>
+          <td class="label">Address</td>
+          <td>{{ employee.contact.address }}</td>
+        </tr>
+
+        <tr>
+          <td class="label">Gender</td>
+          <td>{{ employee.contact.gender }}</td>
+        </tr>
+
+        <tr>
+          <td class="label">Reports To</td>
+          <td>Jeffery Lalor</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</div>
